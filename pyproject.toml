@@ -15,6 +15,9 @@ dependencies = ["numpy", "pandas"]
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
 
+[project.scripts]
+stratifi = "stratifi.cli:main"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/stratifi"]
 
