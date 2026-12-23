@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "strategy-validator"
+name = "stratifi"
 version = "0.0.1"
 description = "Tests whether an investment strategy's results are likely real or luck."
 readme = "README.md"
@@ -16,7 +16,7 @@ dependencies = ["numpy", "pandas"]
 dev = ["pytest", "ruff"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/strategy_validator"]
+packages = ["src/stratifi"]
 
 # Only package these, so private local files can never end up in a release.
 [tool.hatch.build.targets.sdist]

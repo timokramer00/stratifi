@@ -1,7 +1,13 @@
-# Strategy Validator
+# Stratifi
 
 Tests whether an ETF strategy's results are likely real or luck, after costs and
 against SPY. Read `PLAN.md` for milestones and decisions; work on one at a time.
+
+## This branch (`auto-build`)
+
+The user asked Claude to build the whole project on this branch, including the core
+maths, so "Who does what" below does not apply here. The lessons, where the user
+writes the maths, continue separately on `main`. Do not merge without being asked.
 
 ## Who does what
 

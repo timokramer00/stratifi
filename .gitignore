@@ -9,6 +9,7 @@
 /data/
 /holdings/
 /trials/
+/reports/
 *.csv
 *.parquet
 *.xlsx

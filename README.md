@@ -1,4 +1,4 @@
-# Strategy Validator
+# Stratifi
 
 A Python tool that tests whether an investment strategy's results are likely
 real or luck, after costs and against an index fund.

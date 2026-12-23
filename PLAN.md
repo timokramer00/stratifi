@@ -1,4 +1,7 @@
-# Strategy Validator: project plan
+# Stratifi: project plan
+
+> **Branch note:** on `auto-build`, Claude wrote everything, including the maths marked
+> "You" below, at the user's request. The lessons continue on `main`.
 
 ## Context
 
@@ -32,7 +35,7 @@ An open-source Python tool that tests whether an investment strategy's results a
 ## Milestones
 
 ### 0. Project setup
-- Claude: `pyproject.toml`, `src/strategy_validator/`, `tests/`, `.gitignore`, `LICENSE`, short `README.md`, and `CLAUDE.md` holding the rules above.
+- Claude: `pyproject.toml`, `src/stratifi/`, `tests/`, `.gitignore`, `LICENSE`, short `README.md`, and `CLAUDE.md` holding the rules above.
 - You: create a Tiingo account and set the token in your own shell. Never paste it into chat.
 - **Done when:** the package installs in a fresh virtual environment, and pytest and ruff run cleanly.
 
@@ -44,7 +47,7 @@ An open-source Python tool that tests whether an investment strategy's results a
   - annualised Sharpe ratio, with the risk-free rate as an explicit input. A default of 0 is labelled as such in the output
   - drawdown series and maximum drawdown, counting the starting value as a peak
 - Tests: small hand-calculated examples, plus constant prices, too little data, missing values and a loss on day one.
-- **Done when:** `strategy-validator metrics SPY` prints all metrics with the date range, and you can explain each one.
+- **Done when:** `stratifi metrics SPY` prints all metrics with the date range, and you can explain each one.
 
 ### 2. Honest backtest
 - You: portfolio returns from positions, turnover, and costs in basis points per trade.
