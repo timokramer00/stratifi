@@ -16,7 +16,7 @@ from stratifi.significance import (
 
 EVIDENCE = "EVIDENCE OF SKILL"
 NOT_PROVEN = "NOT PROVEN"
-WORSE = "WORSE THAN THE BENCHMARK"
+DID_NOT_BEAT = "DID NOT BEAT THE BENCHMARK"
 LEVEL = 0.05
 SYNTHETIC = "synthetic"
 SYNTHETIC_BANNER = "*** SYNTHETIC DATA: made-up prices, not a market result ***"
@@ -38,7 +38,8 @@ class Verdict:
 def judge(test: Backtest, trial_sharpes: list[float]) -> Verdict:
     """Decide what the evidence supports, after costs and all variants tried.
 
-    - Worse than the benchmark: grew no faster than the index fund.
+    - Did not beat the benchmark: grew no faster than the index fund. The gap may
+      still be luck, so this does not prove that the strategy is worse.
     - Evidence of skill: grew faster, and the bootstrap p-value is below 5% after
       the Bonferroni correction.
     - Not proven: everything else. This does not mean "no skill".
@@ -59,7 +60,7 @@ def judge(test: Backtest, trial_sharpes: list[float]) -> Verdict:
         test.benchmark
     )
     if not faster:
-        text = WORSE
+        text = DID_NOT_BEAT
     elif p_corrected < LEVEL:
         text = EVIDENCE
     else:

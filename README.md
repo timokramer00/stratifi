@@ -53,7 +53,7 @@ earlier. Tiingo's free plan is for personal use: never share or commit its data.
 |---|---|
 | Evidence of skill | Grew faster than the index fund, and luck is an unlikely explanation |
 | Not proven | Grew faster, but it could be luck. Common even for good strategies |
-| Worse than the benchmark | Grew no faster than the index fund |
+| Did not beat the benchmark | Grew no faster than the index fund; the gap may still be luck |
 
 The report compares three portfolios over the same dates: the strategy, the index
 fund, and a mix of index fund and cash with the same average share invested.

@@ -53,12 +53,12 @@ def test_growing_slower_is_worse():
     prices = demo_prices(["A"], days=1500)
     prices["A"] = [100 * 1.0005**i * (1.001 if i % 2 else 1) for i in range(1501)]
     verdict = report.judge(run(fixed_mix("A", 0.5), prices), [0.0])
-    assert verdict.text == report.WORSE
+    assert verdict.text == report.DID_NOT_BEAT
 
 
 def test_buy_and_hold_is_never_evidence():
     test = run(fixed_mix("A", 1.0), demo_prices(["A"], days=500))
-    assert report.judge(test, [0.0]).text == report.WORSE
+    assert report.judge(test, [0.0]).text == report.DID_NOT_BEAT
 
 
 def test_small_lucky_edge_is_not_proven():

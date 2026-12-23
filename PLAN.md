@@ -84,7 +84,7 @@ An open-source Python tool that tests whether an investment strategy's results a
 
 ### 7. Real strategies and first release
 - Test moving-average and momentum rotation rules on a few ETFs chosen in advance.
-- One report per strategy: results after costs, benchmark comparison, uncertainty, number of variants tried, and a verdict of **evidence of skill**, **not proven** or **worse than the benchmark**.
+- One report per strategy: results after costs, benchmark comparison, uncertainty, number of variants tried, and a verdict of **evidence of skill**, **not proven** or **did not beat the benchmark**.
 - **Done when:** someone else can install the tool and run it with their own token, following only the README.
 
 **Later, only if needed:** European ETFs in EUR, CSV import, individual stocks.
