@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Private or licensed data (never commit)
+/data/
+/holdings/
+/trials/
+*.csv
+*.parquet
+*.xlsx
+*.sqlite
+*.db
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Personal Claude Code settings
+.claude/settings.local.json
