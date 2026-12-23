@@ -2,6 +2,10 @@
 
 > **Branch note:** on `auto-build`, Claude wrote everything, including the maths marked
 > "You" below, at the user's request. The lessons continue on `main`.
+> Milestones 0-7 are built. Still open: a real Tiingo download and real-data reports
+> (Milestone 7), and an install by someone else. Results of the synthetic checks,
+> including one that differs from Milestone 5 below, are in
+> `docs/synthetic-results.md`.
 
 ## Context
 

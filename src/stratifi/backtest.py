@@ -6,7 +6,7 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 
-from stratifi.metrics import daily_returns, sharpe_ratio
+from stratifi.metrics import sharpe_ratio
 from stratifi.strategies import Strategy, fixed_mix
 from stratifi.trials import TrialLog
 
@@ -144,10 +144,13 @@ def run_backtest(
     cost_bps: float,
     source: str,
     log: TrialLog,
+    chosen_end: str | None = None,
 ) -> Backtest:
     """Check, run and log one strategy variant. Failures are logged too.
 
     ``source`` names where the prices came from, such as "tiingo" or "synthetic".
+    ``chosen_end`` is an end date picked by the user. Picking dates is another way
+    to try variants, so it is recorded; simply having newer data is not.
     """
     config = {
         "strategy": strategy.name,
@@ -155,6 +158,7 @@ def run_backtest(
         "benchmark": benchmark,
         "cost_bps": cost_bps,
         "first_price": f"{prices.index[0]:%Y-%m-%d}",
+        "chosen_end": chosen_end,
         "source": source,
     }
     try:
@@ -197,8 +201,3 @@ def run_backtest(
         excess_daily_sharpe=sharpe,
     )
     return test
-
-
-def cash_from_prices(prices: pd.Series) -> pd.Series:
-    """Daily cash returns from a Treasury bill ETF such as BIL."""
-    return daily_returns(prices)
